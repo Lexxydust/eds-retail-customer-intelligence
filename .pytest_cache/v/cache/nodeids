@@ -1,0 +1,10 @@
+[
+  "tests/test_database.py::test_database_schema_and_tables",
+  "tests/test_governance.py::test_password_hash_and_verify",
+  "tests/test_governance.py::test_role_permissions",
+  "tests/test_pipeline_integration.py::test_pipeline_loads_data",
+  "tests/test_quality.py::test_quality_checks_return_expected_dimensions",
+  "tests/test_sentiment.py::test_negative_sentiment",
+  "tests/test_sentiment.py::test_neutral_sentiment",
+  "tests/test_sentiment.py::test_positive_sentiment"
+]

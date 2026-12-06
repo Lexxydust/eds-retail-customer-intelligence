@@ -1,0 +1,12 @@
+check_name,total_rows,failed_rows,pass_rate,status
+Completeness - transaction_id,500,0,100.0,PASS
+Completeness - product_id,500,0,100.0,PASS
+Completeness - customer_id,500,7,98.6,WARNING
+Uniqueness - transaction_id,500,3,99.4,WARNING
+Validity - quantity > 0,500,0,100.0,PASS
+Validity - unit_price > 0,500,0,100.0,PASS
+Accuracy - total_amount,500,0,100.0,PASS
+Timeliness - timestamp valid and not future,500,0,100.0,PASS
+Consistency - POS master references,500,7,98.6,WARNING
+Consistency - review master references,149,0,100.0,PASS
+Validity - review rating 1..5,149,0,100.0,PASS

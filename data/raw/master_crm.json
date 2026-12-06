@@ -1,0 +1,436 @@
+{
+  "customers": [
+    {
+      "customer_id": "CUST-001",
+      "customer_name": "Pelanggan 1",
+      "email": "user1@example.com",
+      "city": "Semarang",
+      "membership_tier": "Silver"
+    },
+    {
+      "customer_id": "CUST-002",
+      "customer_name": "Pelanggan 2",
+      "email": "user2@example.com",
+      "city": "Surabaya",
+      "membership_tier": "Platinum"
+    },
+    {
+      "customer_id": "CUST-003",
+      "customer_name": "Pelanggan 3",
+      "email": "user3@example.com",
+      "city": "Surabaya",
+      "membership_tier": "Silver"
+    },
+    {
+      "customer_id": "CUST-004",
+      "customer_name": "Pelanggan 4",
+      "email": "user4@example.com",
+      "city": "Jakarta",
+      "membership_tier": "Platinum"
+    },
+    {
+      "customer_id": "CUST-005",
+      "customer_name": "Pelanggan 5",
+      "email": "user5@example.com",
+      "city": "Bandung",
+      "membership_tier": "Platinum"
+    },
+    {
+      "customer_id": "CUST-006",
+      "customer_name": "Pelanggan 6",
+      "email": "user6@example.com",
+      "city": "Surabaya",
+      "membership_tier": "Silver"
+    },
+    {
+      "customer_id": "CUST-007",
+      "customer_name": "Pelanggan 7",
+      "email": "user7@example.com",
+      "city": "Jakarta",
+      "membership_tier": "Bronze"
+    },
+    {
+      "customer_id": "CUST-008",
+      "customer_name": "Pelanggan 8",
+      "email": "user8@example.com",
+      "city": "Jakarta",
+      "membership_tier": "Bronze"
+    },
+    {
+      "customer_id": "CUST-009",
+      "customer_name": "Pelanggan 9",
+      "email": "user9@example.com",
+      "city": "Semarang",
+      "membership_tier": "Platinum"
+    },
+    {
+      "customer_id": "CUST-010",
+      "customer_name": "Pelanggan 10",
+      "email": "user10@example.com",
+      "city": "Bandung",
+      "membership_tier": "Bronze"
+    },
+    {
+      "customer_id": "CUST-011",
+      "customer_name": "Pelanggan 11",
+      "email": "user11@example.com",
+      "city": "Semarang",
+      "membership_tier": "Bronze"
+    },
+    {
+      "customer_id": "CUST-012",
+      "customer_name": "Pelanggan 12",
+      "email": "user12@example.com",
+      "city": "Jakarta",
+      "membership_tier": "Gold"
+    },
+    {
+      "customer_id": "CUST-013",
+      "customer_name": "Pelanggan 13",
+      "email": "user13@example.com",
+      "city": "Bandung",
+      "membership_tier": "Platinum"
+    },
+    {
+      "customer_id": "CUST-014",
+      "customer_name": "Pelanggan 14",
+      "email": "user14@example.com",
+      "city": "Surabaya",
+      "membership_tier": "Gold"
+    },
+    {
+      "customer_id": "CUST-015",
+      "customer_name": "Pelanggan 15",
+      "email": "user15@example.com",
+      "city": "Medan",
+      "membership_tier": "Bronze"
+    },
+    {
+      "customer_id": "CUST-016",
+      "customer_name": "Pelanggan 16",
+      "email": "user16@example.com",
+      "city": "Jakarta",
+      "membership_tier": "Silver"
+    },
+    {
+      "customer_id": "CUST-017",
+      "customer_name": "Pelanggan 17",
+      "email": "user17@example.com",
+      "city": "Jakarta",
+      "membership_tier": "Gold"
+    },
+    {
+      "customer_id": "CUST-018",
+      "customer_name": "Pelanggan 18",
+      "email": "user18@example.com",
+      "city": "Surabaya",
+      "membership_tier": "Gold"
+    },
+    {
+      "customer_id": "CUST-019",
+      "customer_name": "Pelanggan 19",
+      "email": "user19@example.com",
+      "city": "Medan",
+      "membership_tier": "Bronze"
+    },
+    {
+      "customer_id": "CUST-020",
+      "customer_name": "Pelanggan 20",
+      "email": "user20@example.com",
+      "city": "Jakarta",
+      "membership_tier": "Bronze"
+    },
+    {
+      "customer_id": "CUST-021",
+      "customer_name": "Pelanggan 21",
+      "email": "user21@example.com",
+      "city": "Jakarta",
+      "membership_tier": "Silver"
+    },
+    {
+      "customer_id": "CUST-022",
+      "customer_name": "Pelanggan 22",
+      "email": "user22@example.com",
+      "city": "Bandung",
+      "membership_tier": "Gold"
+    },
+    {
+      "customer_id": "CUST-023",
+      "customer_name": "Pelanggan 23",
+      "email": "user23@example.com",
+      "city": "Surabaya",
+      "membership_tier": "Platinum"
+    },
+    {
+      "customer_id": "CUST-024",
+      "customer_name": "Pelanggan 24",
+      "email": "user24@example.com",
+      "city": "Semarang",
+      "membership_tier": "Gold"
+    },
+    {
+      "customer_id": "CUST-025",
+      "customer_name": "Pelanggan 25",
+      "email": "user25@example.com",
+      "city": "Jakarta",
+      "membership_tier": "Gold"
+    },
+    {
+      "customer_id": "CUST-026",
+      "customer_name": "Pelanggan 26",
+      "email": "user26@example.com",
+      "city": "Surabaya",
+      "membership_tier": "Silver"
+    },
+    {
+      "customer_id": "CUST-027",
+      "customer_name": "Pelanggan 27",
+      "email": "user27@example.com",
+      "city": "Jakarta",
+      "membership_tier": "Platinum"
+    },
+    {
+      "customer_id": "CUST-028",
+      "customer_name": "Pelanggan 28",
+      "email": "user28@example.com",
+      "city": "Medan",
+      "membership_tier": "Platinum"
+    },
+    {
+      "customer_id": "CUST-029",
+      "customer_name": "Pelanggan 29",
+      "email": "user29@example.com",
+      "city": "Surabaya",
+      "membership_tier": "Platinum"
+    },
+    {
+      "customer_id": "CUST-030",
+      "customer_name": "Pelanggan 30",
+      "email": "user30@example.com",
+      "city": "Medan",
+      "membership_tier": "Platinum"
+    },
+    {
+      "customer_id": "CUST-031",
+      "customer_name": "Pelanggan 31",
+      "email": "user31@example.com",
+      "city": "Bandung",
+      "membership_tier": "Bronze"
+    },
+    {
+      "customer_id": "CUST-032",
+      "customer_name": "Pelanggan 32",
+      "email": "user32@example.com",
+      "city": "Bandung",
+      "membership_tier": "Bronze"
+    },
+    {
+      "customer_id": "CUST-033",
+      "customer_name": "Pelanggan 33",
+      "email": "user33@example.com",
+      "city": "Bandung",
+      "membership_tier": "Bronze"
+    },
+    {
+      "customer_id": "CUST-034",
+      "customer_name": "Pelanggan 34",
+      "email": "user34@example.com",
+      "city": "Medan",
+      "membership_tier": "Platinum"
+    },
+    {
+      "customer_id": "CUST-035",
+      "customer_name": "Pelanggan 35",
+      "email": "user35@example.com",
+      "city": "Semarang",
+      "membership_tier": "Platinum"
+    },
+    {
+      "customer_id": "CUST-036",
+      "customer_name": "Pelanggan 36",
+      "email": "user36@example.com",
+      "city": "Bandung",
+      "membership_tier": "Platinum"
+    },
+    {
+      "customer_id": "CUST-037",
+      "customer_name": "Pelanggan 37",
+      "email": "user37@example.com",
+      "city": "Surabaya",
+      "membership_tier": "Bronze"
+    },
+    {
+      "customer_id": "CUST-038",
+      "customer_name": "Pelanggan 38",
+      "email": "user38@example.com",
+      "city": "Bandung",
+      "membership_tier": "Platinum"
+    },
+    {
+      "customer_id": "CUST-039",
+      "customer_name": "Pelanggan 39",
+      "email": "user39@example.com",
+      "city": "Medan",
+      "membership_tier": "Bronze"
+    },
+    {
+      "customer_id": "CUST-040",
+      "customer_name": "Pelanggan 40",
+      "email": "user40@example.com",
+      "city": "Medan",
+      "membership_tier": "Platinum"
+    },
+    {
+      "customer_id": "CUST-041",
+      "customer_name": "Pelanggan 41",
+      "email": "user41@example.com",
+      "city": "Jakarta",
+      "membership_tier": "Bronze"
+    },
+    {
+      "customer_id": "CUST-042",
+      "customer_name": "Pelanggan 42",
+      "email": "user42@example.com",
+      "city": "Surabaya",
+      "membership_tier": "Gold"
+    },
+    {
+      "customer_id": "CUST-043",
+      "customer_name": "Pelanggan 43",
+      "email": "user43@example.com",
+      "city": "Jakarta",
+      "membership_tier": "Silver"
+    },
+    {
+      "customer_id": "CUST-044",
+      "customer_name": "Pelanggan 44",
+      "email": "user44@example.com",
+      "city": "Surabaya",
+      "membership_tier": "Bronze"
+    },
+    {
+      "customer_id": "CUST-045",
+      "customer_name": "Pelanggan 45",
+      "email": "user45@example.com",
+      "city": "Medan",
+      "membership_tier": "Silver"
+    },
+    {
+      "customer_id": "CUST-046",
+      "customer_name": "Pelanggan 46",
+      "email": "user46@example.com",
+      "city": "Medan",
+      "membership_tier": "Gold"
+    },
+    {
+      "customer_id": "CUST-047",
+      "customer_name": "Pelanggan 47",
+      "email": "user47@example.com",
+      "city": "Medan",
+      "membership_tier": "Silver"
+    },
+    {
+      "customer_id": "CUST-048",
+      "customer_name": "Pelanggan 48",
+      "email": "user48@example.com",
+      "city": "Semarang",
+      "membership_tier": "Bronze"
+    },
+    {
+      "customer_id": "CUST-049",
+      "customer_name": "Pelanggan 49",
+      "email": "user49@example.com",
+      "city": "Jakarta",
+      "membership_tier": "Silver"
+    },
+    {
+      "customer_id": "CUST-050",
+      "customer_name": "Pelanggan 50",
+      "email": "user50@example.com",
+      "city": "Semarang",
+      "membership_tier": "Platinum"
+    }
+  ],
+  "products": [
+    {
+      "product_id": "PRD-101",
+      "product_name": "Laptop UltraBook 14\"",
+      "category": "Elektronik",
+      "unit_cost": 6500000
+    },
+    {
+      "product_id": "PRD-102",
+      "product_name": "Wireless Headphones",
+      "category": "Aksesori",
+      "unit_cost": 350000
+    },
+    {
+      "product_id": "PRD-103",
+      "product_name": "Smartphone Pro 128GB",
+      "category": "Elektronik",
+      "unit_cost": 4800000
+    },
+    {
+      "product_id": "PRD-104",
+      "product_name": "Mechanical Keyboard",
+      "category": "Aksesori",
+      "unit_cost": 650000
+    },
+    {
+      "product_id": "PRD-105",
+      "product_name": "Smartwatch Fit",
+      "category": "Wearable",
+      "unit_cost": 950000
+    },
+    {
+      "product_id": "PRD-106",
+      "product_name": "Backpack Waterproof",
+      "category": "Fashion",
+      "unit_cost": 180000
+    },
+    {
+      "product_id": "PRD-107",
+      "product_name": "Coffee Maker Espresso",
+      "category": "Peralatan Rumah",
+      "unit_cost": 1100000
+    },
+    {
+      "product_id": "PRD-108",
+      "product_name": "Gaming Mouse RGB",
+      "category": "Aksesori",
+      "unit_cost": 250000
+    },
+    {
+      "product_id": "PRD-109",
+      "product_name": "Powerbank 20000mAh",
+      "category": "Aksesori",
+      "unit_cost": 150000
+    }
+  ],
+  "stores": [
+    {
+      "store_id": "STR-001",
+      "store_name": "Toko Utama Jakarta",
+      "city": "Jakarta",
+      "region": "DKI Jakarta"
+    },
+    {
+      "store_id": "STR-002",
+      "store_name": "Cabang Dago Bandung",
+      "city": "Bandung",
+      "region": "Jawa Barat"
+    },
+    {
+      "store_id": "STR-003",
+      "store_name": "Cabang Tunjungan Surabaya",
+      "city": "Surabaya",
+      "region": "Jawa Timur"
+    },
+    {
+      "store_id": "STR-004",
+      "store_name": "Cabang Merdeka Medan",
+      "city": "Medan",
+      "region": "Sumatera Utara"
+    }
+  ]
+}

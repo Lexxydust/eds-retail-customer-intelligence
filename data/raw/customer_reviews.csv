@@ -1,0 +1,150 @@
+review_id,customer_id,product_id,review_text,rating_stars,review_timestamp
+REV-001,CUST-032,PRD-103,"Kualitas produk memuaskan, sangat rekomendasi!",4,2026-11-11
+REV-002,CUST-016,PRD-106,"Pelayanan toko mantap, seller sangat responsif dan cepat.",1,2026-11-17
+REV-003,CUST-015,PRD-109,Sangat puas! Kualitas terbaik dan harga bersaing.,4,2026-11-08
+REV-004,CUST-006,PRD-108,"Pengiriman lambat sekali, butuh 5 hari baru sampai.",5,2026-11-15
+REV-005,CUST-006,PRD-108,"Pengiriman lambat sekali, butuh 5 hari baru sampai.",3,2026-11-04
+REV-006,CUST-032,PRD-101,"Kualitas produk memuaskan, sangat rekomendasi!",4,2026-11-14
+REV-007,CUST-003,PRD-109,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",1,2026-11-20
+REV-008,CUST-040,PRD-105,"Biasa saja, sesuai dengan harganya yang cukup murah.",4,2026-11-11
+REV-009,CUST-024,PRD-101,"Biasa saja, sesuai dengan harganya yang cukup murah.",4,2026-11-11
+REV-010,CUST-036,PRD-108,"Produk jelek, baru dipakai dua hari langsung rusak.",4,2026-11-04
+REV-011,CUST-007,PRD-104,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",3,2026-11-12
+REV-012,CUST-041,PRD-105,"Produk jelek, baru dipakai dua hari langsung rusak.",1,2026-11-02
+REV-013,CUST-011,PRD-108,"Kecewa banget, barang datang dalam keadaan rusak dan lambat.",4,2026-11-04
+REV-014,CUST-017,PRD-104,"Biasa saja, sesuai dengan harganya yang cukup murah.",1,2026-11-13
+REV-015,CUST-014,PRD-108,"Biasa saja, sesuai dengan harganya yang cukup murah.",3,2026-11-04
+REV-016,CUST-049,PRD-107,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",5,2026-11-04
+REV-017,CUST-050,PRD-108,"Pengiriman lambat sekali, butuh 5 hari baru sampai.",5,2026-11-17
+REV-018,CUST-009,PRD-108,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",5,2026-11-24
+REV-019,CUST-004,PRD-109,Sangat puas! Kualitas terbaik dan harga bersaing.,5,2026-11-16
+REV-020,CUST-033,PRD-103,"Kecewa banget, barang datang dalam keadaan rusak dan lambat.",2,2026-11-04
+REV-021,CUST-025,PRD-106,Sangat puas! Kualitas terbaik dan harga bersaing.,4,2026-11-20
+REV-022,CUST-045,PRD-104,"Pelayanan toko mantap, seller sangat responsif dan cepat.",4,2026-11-11
+REV-023,CUST-019,PRD-108,"Kecewa banget, barang datang dalam keadaan rusak dan lambat.",2,2026-11-14
+REV-024,CUST-039,PRD-109,"Pelayanan toko mantap, seller sangat responsif dan cepat.",5,2026-11-11
+REV-025,CUST-046,PRD-109,"Biasa saja, sesuai dengan harganya yang cukup murah.",2,2026-11-07
+REV-026,CUST-040,PRD-105,"Produk jelek, baru dipakai dua hari langsung rusak.",2,2026-11-23
+REV-027,CUST-042,PRD-103,"Produk jelek, baru dipakai dua hari langsung rusak.",1,2026-11-12
+REV-028,CUST-036,PRD-108,Sangat puas! Kualitas terbaik dan harga bersaing.,5,2026-11-10
+REV-029,CUST-028,PRD-101,"Kualitas produk memuaskan, sangat rekomendasi!",1,2026-11-13
+REV-030,CUST-010,PRD-101,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",2,2026-11-09
+REV-031,CUST-049,PRD-103,"Pelayanan toko mantap, seller sangat responsif dan cepat.",3,2026-11-05
+REV-032,CUST-004,PRD-105,"Biasa saja, sesuai dengan harganya yang cukup murah.",5,2026-11-02
+REV-033,CUST-023,PRD-108,"Kualitas produk memuaskan, sangat rekomendasi!",5,2026-11-22
+REV-034,CUST-048,PRD-109,"Biasa saja, sesuai dengan harganya yang cukup murah.",5,2026-11-13
+REV-035,CUST-016,PRD-109,"Pelayanan toko mantap, seller sangat responsif dan cepat.",1,2026-11-13
+REV-036,CUST-025,PRD-107,"Produk jelek, baru dipakai dua hari langsung rusak.",5,2026-11-02
+REV-037,CUST-001,PRD-105,"Biasa saja, sesuai dengan harganya yang cukup murah.",5,2026-11-15
+REV-038,CUST-015,PRD-106,"Biasa saja, sesuai dengan harganya yang cukup murah.",2,2026-11-10
+REV-039,CUST-029,PRD-103,"Kualitas produk memuaskan, sangat rekomendasi!",2,2026-11-06
+REV-040,CUST-048,PRD-109,"Kualitas produk memuaskan, sangat rekomendasi!",4,2026-11-02
+REV-041,CUST-028,PRD-105,"Pelayanan toko mantap, seller sangat responsif dan cepat.",2,2026-11-06
+REV-042,CUST-038,PRD-105,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",3,2026-11-15
+REV-043,CUST-046,PRD-103,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",2,2026-11-11
+REV-044,CUST-039,PRD-101,"Pelayanan toko mantap, seller sangat responsif dan cepat.",4,2026-11-19
+REV-045,CUST-036,PRD-106,"Kualitas produk memuaskan, sangat rekomendasi!",3,2026-11-17
+REV-046,CUST-015,PRD-103,"Kualitas produk memuaskan, sangat rekomendasi!",5,2026-11-06
+REV-047,CUST-027,PRD-109,Sangat puas! Kualitas terbaik dan harga bersaing.,1,2026-11-12
+REV-048,CUST-015,PRD-104,"Produk jelek, baru dipakai dua hari langsung rusak.",3,2026-11-12
+REV-049,CUST-019,PRD-104,"Pengiriman lambat sekali, butuh 5 hari baru sampai.",5,2026-11-21
+REV-050,CUST-001,PRD-102,"Produk jelek, baru dipakai dua hari langsung rusak.",4,2026-11-08
+REV-051,CUST-042,PRD-104,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",3,2026-11-13
+REV-052,CUST-008,PRD-107,"Pelayanan toko mantap, seller sangat responsif dan cepat.",5,2026-11-24
+REV-053,CUST-019,PRD-101,"Produk jelek, baru dipakai dua hari langsung rusak.",5,2026-11-17
+REV-054,CUST-029,PRD-108,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",3,2026-11-21
+REV-055,CUST-013,PRD-106,"Kualitas produk memuaskan, sangat rekomendasi!",1,2026-11-06
+REV-056,CUST-050,PRD-109,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",1,2026-11-07
+REV-057,CUST-043,PRD-104,Sangat puas! Kualitas terbaik dan harga bersaing.,1,2026-11-07
+REV-058,CUST-035,PRD-107,"Kualitas produk memuaskan, sangat rekomendasi!",2,2026-11-01
+REV-059,CUST-030,PRD-106,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",1,2026-11-03
+REV-060,CUST-004,PRD-103,"Pelayanan toko mantap, seller sangat responsif dan cepat.",5,2026-11-03
+REV-061,CUST-037,PRD-104,"Pelayanan toko mantap, seller sangat responsif dan cepat.",4,2026-11-13
+REV-062,CUST-029,PRD-107,Sangat puas! Kualitas terbaik dan harga bersaing.,3,2026-11-01
+REV-063,CUST-025,PRD-102,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",5,2026-11-03
+REV-064,CUST-049,PRD-101,"Kualitas produk memuaskan, sangat rekomendasi!",3,2026-11-17
+REV-065,CUST-007,PRD-105,"Pelayanan toko mantap, seller sangat responsif dan cepat.",5,2026-11-03
+REV-066,CUST-019,PRD-108,Sangat puas! Kualitas terbaik dan harga bersaing.,4,2026-11-22
+REV-067,CUST-002,PRD-108,"Kecewa banget, barang datang dalam keadaan rusak dan lambat.",5,2026-11-08
+REV-068,CUST-009,PRD-107,"Pelayanan toko mantap, seller sangat responsif dan cepat.",2,2026-11-10
+REV-069,CUST-044,PRD-106,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",5,2026-11-18
+REV-070,CUST-010,PRD-102,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",1,2026-11-19
+REV-071,CUST-039,PRD-107,"Kualitas produk memuaskan, sangat rekomendasi!",3,2026-11-07
+REV-072,CUST-048,PRD-106,"Biasa saja, sesuai dengan harganya yang cukup murah.",4,2026-11-21
+REV-073,CUST-033,PRD-103,"Kecewa banget, barang datang dalam keadaan rusak dan lambat.",2,2026-11-08
+REV-074,CUST-040,PRD-105,"Biasa saja, sesuai dengan harganya yang cukup murah.",1,2026-11-06
+REV-075,CUST-043,PRD-101,"Pengiriman lambat sekali, butuh 5 hari baru sampai.",5,2026-11-03
+REV-076,CUST-019,PRD-102,"Pelayanan toko mantap, seller sangat responsif dan cepat.",1,2026-11-07
+REV-077,CUST-047,PRD-108,"Produk jelek, baru dipakai dua hari langsung rusak.",3,2026-11-05
+REV-078,CUST-043,PRD-104,"Kualitas produk memuaskan, sangat rekomendasi!",3,2026-11-20
+REV-079,CUST-005,PRD-104,"Produk jelek, baru dipakai dua hari langsung rusak.",4,2026-11-15
+REV-080,CUST-022,PRD-105,"Kecewa banget, barang datang dalam keadaan rusak dan lambat.",5,2026-11-19
+REV-081,CUST-024,PRD-106,Sangat puas! Kualitas terbaik dan harga bersaing.,2,2026-11-01
+REV-082,CUST-021,PRD-104,"Biasa saja, sesuai dengan harganya yang cukup murah.",4,2026-11-09
+REV-083,CUST-024,PRD-103,"Produk jelek, baru dipakai dua hari langsung rusak.",4,2026-11-15
+REV-084,CUST-029,PRD-106,"Pelayanan toko mantap, seller sangat responsif dan cepat.",4,2026-11-18
+REV-085,CUST-007,PRD-103,"Kualitas produk memuaskan, sangat rekomendasi!",3,2026-11-05
+REV-086,CUST-035,PRD-104,"Pelayanan toko mantap, seller sangat responsif dan cepat.",1,2026-11-24
+REV-087,CUST-005,PRD-101,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",5,2026-11-19
+REV-088,CUST-026,PRD-104,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",5,2026-11-09
+REV-089,CUST-035,PRD-109,"Pengiriman lambat sekali, butuh 5 hari baru sampai.",2,2026-11-12
+REV-090,CUST-026,PRD-104,"Pelayanan toko mantap, seller sangat responsif dan cepat.",2,2026-11-15
+REV-091,CUST-033,PRD-109,"Kualitas produk memuaskan, sangat rekomendasi!",4,2026-11-12
+REV-092,CUST-033,PRD-101,"Biasa saja, sesuai dengan harganya yang cukup murah.",5,2026-11-22
+REV-093,CUST-011,PRD-109,"Kecewa banget, barang datang dalam keadaan rusak dan lambat.",4,2026-11-06
+REV-094,CUST-012,PRD-103,"Pengiriman lambat sekali, butuh 5 hari baru sampai.",3,2026-11-02
+REV-095,CUST-015,PRD-108,"Biasa saja, sesuai dengan harganya yang cukup murah.",1,2026-11-09
+REV-096,CUST-024,PRD-104,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",2,2026-11-17
+REV-097,CUST-024,PRD-107,"Pengiriman lambat sekali, butuh 5 hari baru sampai.",4,2026-11-02
+REV-098,CUST-003,PRD-106,"Kualitas produk memuaskan, sangat rekomendasi!",5,2026-11-21
+REV-099,CUST-018,PRD-105,"Kecewa banget, barang datang dalam keadaan rusak dan lambat.",4,2026-11-21
+REV-100,CUST-025,PRD-106,"Kualitas produk memuaskan, sangat rekomendasi!",5,2026-11-09
+REV-101,CUST-025,PRD-104,Sangat puas! Kualitas terbaik dan harga bersaing.,3,2026-11-12
+REV-102,CUST-032,PRD-108,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",5,2026-11-05
+REV-103,CUST-029,PRD-103,"Biasa saja, sesuai dengan harganya yang cukup murah.",1,2026-11-17
+REV-104,CUST-042,PRD-105,"Biasa saja, sesuai dengan harganya yang cukup murah.",2,2026-11-06
+REV-105,CUST-011,PRD-106,"Kualitas produk memuaskan, sangat rekomendasi!",2,2026-11-14
+REV-106,CUST-022,PRD-102,"Pengiriman lambat sekali, butuh 5 hari baru sampai.",4,2026-11-16
+REV-107,CUST-014,PRD-103,Sangat puas! Kualitas terbaik dan harga bersaing.,1,2026-11-08
+REV-108,CUST-003,PRD-103,"Kecewa banget, barang datang dalam keadaan rusak dan lambat.",2,2026-11-21
+REV-109,CUST-033,PRD-101,"Kecewa banget, barang datang dalam keadaan rusak dan lambat.",1,2026-11-06
+REV-110,CUST-017,PRD-103,Sangat puas! Kualitas terbaik dan harga bersaing.,5,2026-11-19
+REV-111,CUST-041,PRD-101,"Pelayanan toko mantap, seller sangat responsif dan cepat.",1,2026-11-07
+REV-112,CUST-029,PRD-108,"Pengiriman lambat sekali, butuh 5 hari baru sampai.",2,2026-11-08
+REV-113,CUST-027,PRD-103,"Kecewa banget, barang datang dalam keadaan rusak dan lambat.",5,2026-11-22
+REV-114,CUST-033,PRD-105,"Kecewa banget, barang datang dalam keadaan rusak dan lambat.",3,2026-11-15
+REV-115,CUST-039,PRD-102,"Biasa saja, sesuai dengan harganya yang cukup murah.",4,2026-11-13
+REV-116,CUST-009,PRD-102,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",2,2026-11-17
+REV-117,CUST-033,PRD-107,"Kecewa banget, barang datang dalam keadaan rusak dan lambat.",5,2026-11-04
+REV-118,CUST-012,PRD-108,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",5,2026-11-17
+REV-119,CUST-049,PRD-102,"Kualitas produk memuaskan, sangat rekomendasi!",4,2026-11-22
+REV-120,CUST-009,PRD-109,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",4,2026-11-17
+REV-121,CUST-027,PRD-106,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",5,2026-11-14
+REV-122,CUST-015,PRD-108,Sangat puas! Kualitas terbaik dan harga bersaing.,3,2026-11-19
+REV-123,CUST-048,PRD-102,Sangat puas! Kualitas terbaik dan harga bersaing.,2,2026-11-09
+REV-124,CUST-031,PRD-104,"Kualitas produk memuaskan, sangat rekomendasi!",3,2026-11-20
+REV-125,CUST-035,PRD-107,"Pelayanan toko mantap, seller sangat responsif dan cepat.",2,2026-11-01
+REV-126,CUST-046,PRD-101,"Kualitas produk memuaskan, sangat rekomendasi!",5,2026-11-01
+REV-127,CUST-025,PRD-104,"Produk jelek, baru dipakai dua hari langsung rusak.",4,2026-11-12
+REV-128,CUST-007,PRD-103,Sangat puas! Kualitas terbaik dan harga bersaing.,5,2026-11-09
+REV-129,CUST-017,PRD-109,Sangat puas! Kualitas terbaik dan harga bersaing.,5,2026-11-12
+REV-130,CUST-040,PRD-105,Sangat puas! Kualitas terbaik dan harga bersaing.,2,2026-11-14
+REV-131,CUST-036,PRD-109,"Pengiriman lambat sekali, butuh 5 hari baru sampai.",2,2026-11-12
+REV-132,CUST-036,PRD-109,"Pengiriman lambat sekali, butuh 5 hari baru sampai.",3,2026-11-10
+REV-133,CUST-037,PRD-106,Sangat puas! Kualitas terbaik dan harga bersaing.,2,2026-11-22
+REV-134,CUST-008,PRD-104,"Pengiriman lambat sekali, butuh 5 hari baru sampai.",2,2026-11-04
+REV-135,CUST-014,PRD-109,Sangat puas! Kualitas terbaik dan harga bersaing.,3,2026-11-18
+REV-136,CUST-040,PRD-101,"Kecewa banget, barang datang dalam keadaan rusak dan lambat.",4,2026-11-21
+REV-137,CUST-001,PRD-102,"Kecewa banget, barang datang dalam keadaan rusak dan lambat.",4,2026-11-20
+REV-138,CUST-028,PRD-102,"Kualitas produk memuaskan, sangat rekomendasi!",3,2026-11-08
+REV-139,CUST-024,PRD-102,"Barang bagus sekali, pengiriman sangat cepat dan packing aman!",4,2026-11-13
+REV-140,CUST-040,PRD-109,"Pelayanan toko mantap, seller sangat responsif dan cepat.",5,2026-11-02
+REV-141,CUST-050,PRD-103,"Pengiriman lambat sekali, butuh 5 hari baru sampai.",4,2026-11-01
+REV-142,CUST-013,PRD-109,"Pelayanan toko mantap, seller sangat responsif dan cepat.",2,2026-11-02
+REV-143,CUST-039,PRD-109,"Biasa saja, sesuai dengan harganya yang cukup murah.",5,2026-11-06
+REV-144,CUST-044,PRD-101,"Produk jelek, baru dipakai dua hari langsung rusak.",2,2026-11-21
+REV-145,CUST-001,PRD-103,"Kualitas produk memuaskan, sangat rekomendasi!",3,2026-11-13
+REV-146,CUST-023,PRD-107,Sangat puas! Kualitas terbaik dan harga bersaing.,5,2026-11-07
+REV-147,CUST-034,PRD-101,"Kualitas produk memuaskan, sangat rekomendasi!",1,2026-11-18
+REV-148,CUST-019,PRD-109,"Produk jelek, baru dipakai dua hari langsung rusak.",3,2026-11-09
+REV-149,CUST-015,PRD-104,"Pengiriman lambat sekali, butuh 5 hari baru sampai.",4,2026-11-19
