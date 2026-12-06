@@ -45,9 +45,9 @@ ETL menggunakan full refresh dalam satu transaksi PostgreSQL. Jika gagal, transa
 
 | Username | Password awal | Role |
 |---|---|---|
-| admin | AdminDemo!2026 | Admin/Data Engineer |
-| analyst | AnalystDemo!2026 | Business Analyst |
-| executive | ExecutiveDemo!2026 | Executive |
+| admin | 123 | Admin/Data Engineer |
+| analyst | 123 | Business Analyst |
+| executive | 123 | Executive |
 
 Ganti password demo sebelum penggunaan di luar demonstrasi lokal. Login aplikasi menggunakan hash PBKDF2. Pembatasan akses dashboard berbasis role aplikasi. Untuk pembatasan tingkat database PostgreSQL, lihat `sql/postgres_roles.sql`, ubah password role sebelum menjalankannya.
 
